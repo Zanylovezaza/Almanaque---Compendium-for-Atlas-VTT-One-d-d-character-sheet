@@ -1,0 +1,9 @@
+{
+  "id": "almanaque",
+  "name": "Almanac",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "5etools compendium of items and spells with drag & drop onto One DnD Character Sheet sheets.",
+  "author": "Zany",
+  "isDesktopOnly": false
+}
