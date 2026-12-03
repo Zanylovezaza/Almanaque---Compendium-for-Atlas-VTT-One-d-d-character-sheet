@@ -1,9 +1,0 @@
-{
-  "id": "almanaque",
-  "name": "Almanaque",
-  "version": "0.1.0",
-  "minAppVersion": "1.5.0",
-  "description": "Compêndio de itens e magias do 5etools com drag & drop para as fichas do One DnD Character Sheet.",
-  "author": "Você",
-  "isDesktopOnly": false
-}
