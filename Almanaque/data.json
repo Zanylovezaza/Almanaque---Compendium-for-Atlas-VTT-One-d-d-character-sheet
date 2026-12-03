@@ -1,0 +1,10 @@
+{
+  "dataBase": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/",
+  "sources": "",
+  "itemsFolder": "Items",
+  "spellsFolder": "Spells",
+  "acceptAnyNote": false,
+  "pageSize": 60,
+  "expandVariants": true,
+  "settingsVersion": 2
+}
